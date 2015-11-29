@@ -1,6 +1,12 @@
-Welcome to the RPGTown_VGDC wiki!
+**# Welcome to the Lustrous Legacy (formerly RPGTown) wiki!**
 
-RPGTown (Lustrous Legacy) is a game project being created for VGDC.
-VGDC is a game development club at UC Irvine.
+Lustrous Legacy is a game project being developed for the Video Game and Development Club at the University of California Irvine.
 
-Currently, there isn't much here.
+**# The Team:**
+- Hayden McFarland _(Project Lead / Programmer)_
+- Jonathan Mayer _(Programmer)_
+- Audrey Fu Lai _(Programmer)_
+- Darion Downsen _(Writer)_
+- Diego Guzman _(Designer)_
+- Mark Pareja _(Artist)_
+- Kristina Wong _(Sound Engineer)_
